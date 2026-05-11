@@ -34,7 +34,7 @@ El sistema fue desarrollado utilizando Angular y Django REST Framework mediante 
 
 ## Herramientas
 - Git
-- GitHub
+- GitHub (con el formato de rama: feature/*funcionalidad)
 - Angular CLI
 
 ---
