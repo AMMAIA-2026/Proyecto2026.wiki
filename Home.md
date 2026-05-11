@@ -53,12 +53,12 @@ El sistema fue desarrollado utilizando Angular y Django REST Framework mediante 
 
 # Navegación
 
-- [Requerimientos](Requerimientos)
-- [Historias de Usuario](Historias-de-Usuario)
-- [Scrum](Scrum)
-- [Arquitectura](Arquitectura)
-- [DER y Modelo Relacional](DER-y-Modelo-Relacional)
-- [Instalación](Instalacion)
+- [Requerimientos](1.Requerimientos)
+- [Historias de Usuario](2.Historias-de-Usuario)
+- [Scrum](3.Scrum)
+- [Arquitectura](4.Arquitectura)
+- [DER y Modelo Relacional](5.DER-y-Modelo-Relacional)
+- [Instalación](6.Instalacion)
 
 ---
 
