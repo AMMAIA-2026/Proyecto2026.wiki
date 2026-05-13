@@ -53,7 +53,8 @@ El sistema fue desarrollado utilizando Angular y Django REST Framework mediante 
 
 # Documentación de SangreYa
 
-- [Documento](https://docs.google.com/document/d/1TD5-FLCRcmudH_-FjkfkWlEzZJlPAyTQIrOo89Tc0NI/edit?usp=sharing)
+- [Documento del Proyecto](https://docs.google.com/document/d/1eHSuUSx-HrWhXMKnI-Xa_y5rEf4oDDa4/edit#heading=h.keom0x1owuou)
+
 
 ---
 
