@@ -62,7 +62,8 @@ El sistema fue desarrollado utilizando Angular y Django REST Framework mediante 
 
 - [Requerimientos](https://github.com/Modulo-Programador-Web-2026/Proyecto2026/wiki/1.-Requerimientos)
 - [Historias de Usuario](https://github.com/Modulo-Programador-Web-2026/Proyecto2026/wiki/2.-Historias-de-Usuario)
-- [Actas de Reunión](https://github.com/Modulo-Programador-Web-2026/Proyecto2026/wiki/3.-Actas-de-Reuni%C3%B3n)
+- [Actas de Reunión - Sprint 1](https://github.com/Modulo-Programador-Web-2026/Proyecto2026/wiki/3.1-Actas-de-Reuni%C3%B3n-%E2%80%90%E2%80%90-Sprint-1)
+- [Actas de Reunión - Sprint 2](https://github.com/Modulo-Programador-Web-2026/Proyecto2026/wiki/3.2-Actas-de-Reuni%C3%B3n-%E2%80%90%E2%80%90-Sprint-2)
 - [Arquitectura](https://github.com/Modulo-Programador-Web-2026/Proyecto2026/wiki/4.-Arquitectura)
 - [Diagramas](https://github.com/Modulo-Programador-Web-2026/Proyecto2026/wiki/5.-Diagramas)
 - [Instalación](https://github.com/Modulo-Programador-Web-2026/Proyecto2026/wiki/6.-Instalaci%C3%B3n)
